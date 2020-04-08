@@ -1,4 +1,4 @@
-Welcome to the WLED wiki!
+Welcome to the WLED Doorbell usermod wiki!
 
 This repo has modifications to make the WLED project work as a doorbell button, and doorbell chime.
 
@@ -10,4 +10,4 @@ This allows chimes to be played remotely using E1.31, or using some of the built
 
 Each LED must be reset to off before the solenoid can be triggered again.
 
-
+One key thing that had to be added outside of the usermod section, was the user mqtt subscription and notifications.
